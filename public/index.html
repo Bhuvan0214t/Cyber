@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LearnMate AI — Learn Smarter. Understand Better.</title>
+  <meta name="description" content="LearnMate AI is an AI-powered learning companion for college students to master difficult subjects, learn from notes, take smart quizzes, and track academic progress." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    if (window.tailwind) {
+      window.tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              navy: {
+                950: '#050816',
+                900: '#090f24',
+                850: '#0d1530',
+                800: '#121c3d',
+                700: '#1b2854'
+              },
+              accent: {
+                400: '#a78bfa',
+                500: '#8b5cf6',
+                600: '#7c3aed'
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+              display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif']
+            }
+          }
+        }
+      };
+    }
+  </script>
+  <link rel="stylesheet" href="/css/theme.css" />
+</head>
+<body class="bg-[#050816] text-slate-100 antialiased selection:bg-violet-500/30 selection:text-violet-100">
+  <div id="root">
+    <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;background:#050816;color:#cbd5e1;font-family:system-ui,sans-serif;">
+      Loading LearnMate AI...
+    </div>
+  </div>
+
+  <!-- React 18 UMD (with automatic offline fallback shim) -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="/vendor/react-shim.js"></script>
+
+  <!-- Optional PDF.js for rich PDF parsing when online (built-in pure-JS fallback always works offline) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+  <!-- LearnMate AI Core Modules -->
+  <script src="/js/demoData.js"></script>
+  <script src="/js/pdfExtractor.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/store.js"></script>
+
+  <!-- UI Components -->
+  <script src="/js/components/Icons.js"></script>
+  <script src="/js/components/Charts.js"></script>
+  <script src="/js/components/Sidebar.js"></script>
+  <script src="/js/components/Dashboard.js"></script>
+  <script src="/js/components/AITutor.js"></script>
+  <script src="/js/components/MyMaterials.js"></script>
+  <script src="/js/components/SmartQuiz.js"></script>
+  <script src="/js/components/StudyPlanner.js"></script>
+  <script src="/js/components/ProgressTracker.js"></script>
+  <script src="/js/components/Settings.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
